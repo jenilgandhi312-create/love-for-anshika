@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Anshika ❤️</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .handwriting {
+      font-family: 'Patrick Hand', cursive;
+    }
+
+    .letter {
+      animation: popUp 0.6s ease forwards;
+      opacity: 0;
+      transform: translateY(30px) scale(0.9);
+    }
+
+    @keyframes popUp {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-pink-100 via-red-100 to-purple-100 min-h-screen flex items-center justify-center p-4">
+
+  <!-- Start Page -->
+  <div id="startPage" class="text-center bg-white/80 backdrop-blur-lg p-8 rounded-3xl shadow-xl max-w-md">
+    <h1 class="text-4xl font-semibold text-pink-600 mb-4">Hey Anshika ❤️</h1>
+    <p class="text-gray-700 mb-6 text-lg">I made something from my heart… just for you.</p>
+    <button onclick="openBox()"
+      class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full shadow-lg transition">
+      Open My Letters 💌
+    </button>
+  </div>
+
+  <!-- Letters Page -->
+  <div id="lettersPage" class="hidden w-full max-w-5xl">
+
+    <h2 class="text-3xl font-semibold text-center text-pink-600 mb-6">My Little Love Box for You 💝</h2>
+
+    <!-- Box -->
+    <div class="bg-pink-200/70 rounded-3xl shadow-2xl p-6 mb-8 text-center">
+      <p class="text-pink-700 font-medium">Each letter is something I feel for you… 💗</p>
+    </div>
+
+    <!-- Letters Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="lettersContainer">
+
+      <!-- Letter 1 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting" style="animation-delay:0.1s">
+        <h3 class="text-pink-500 text-xl mb-2">Dear Anshika,</h3>
+        <p>
+          I still remember how you slowly became the most important part of my life.
+          Without me even realizing it… you became my comfort, my smile, my peace.
+        </p>
+        <p class="mt-2">— Jenil 💗</p>
+      </div>
+
+      <!-- Letter 2 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting" style="animation-delay:0.2s">
+        <h3 class="text-pink-500 text-xl mb-2">My Favorite Person 💕</h3>
+        <p>
+          Whenever I’m tired, sad, confused, or overthinking…
+          your name is the first thing that comes to my mind.
+          You make everything feel lighter.
+        </p>
+        <p class="mt-2">— Yours, Jenil</p>
+      </div>
+
+      <!-- Letter 3 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting" style="animation-delay:0.3s">
+        <h3 class="text-pink-500 text-xl mb-2">About Us ✨</h3>
+        <p>
+          We’re not perfect. We fight, we misunderstand, we overthink…
+          but still, my heart always chooses you.
+          Every single time.
+        </p>
+        <p class="mt-2">— Jenil ❤️</p>
+      </div>
+
+      <!-- Letter 4 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting" style="animation-delay:0.4s">
+        <h3 class="text-pink-500 text-xl mb-2">My Promise 🤞</h3>
+        <p>
+          I promise to respect you, support you, and stand by you.
+          Even on the days when things aren’t easy.
+          I’m not going anywhere.
+        </p>
+        <p class="mt-2">— Always, Jenil</p>
+      </div>
+
+      <!-- Letter 5 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting" style="animation-delay:0.5s">
+        <h3 class="text-pink-500 text-xl mb-2">Why I Love You 💖</h3>
+        <p>
+          I love the way you talk.
+          I love the way you care.
+          I love the way you get angry and still forgive.
+          I love… YOU.
+        </p>
+        <p class="mt-2">— Jenil 🫶</p>
+      </div>
+
+      <!-- Letter 6 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting" style="animation-delay:0.6s">
+        <h3 class="text-pink-500 text-xl mb-2">My Safe Place 🌸</h3>
+        <p>
+          With you, I feel understood.
+          With you, I feel enough.
+          With you, I feel home.
+          And that means everything to me.
+        </p>
+        <p class="mt-2">— Your Jenil</p>
+      </div>
+
+      <!-- Letter 7 -->
+      <div class="letter bg-white rounded-2xl shadow-lg p-5 handwriting sm:col-span-2 lg:col-span-3" style="animation-delay:0.7s">
+        <h3 class="text-pink-600 text-2xl mb-2 text-center">Forever & Always 💍</h3>
+        <p class="text-center">
+          Anshika, no matter what happens in life…
+          I want you by my side.
+          I want to grow with you.
+          I want to choose you every day.
+          Thank you for being mine.
+        </p>
+        <p class="mt-3 text-center">With all my heart — Jenil ❤️</p>
+      </div>
+
+    </div>
+
+    <p class="text-center mt-8 text-pink-500 font-medium">Made with love, only for you 💗</p>
+
+  </div>
+
+  <script>
+    function openBox() {
+      document.getElementById('startPage').classList.add('hidden');
+      document.getElementById('lettersPage').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
